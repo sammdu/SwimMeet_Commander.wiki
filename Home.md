@@ -1,1 +1,1 @@
-Welcome to the SwimMeet_Commander wiki!
+For instructions for usage, development, debugging, and other information, see [User Manual](https://github.com/sammdu/SwimMeet_Commander/wiki/User-Manual).
