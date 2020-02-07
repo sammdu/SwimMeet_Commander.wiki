@@ -1,4 +1,15 @@
-### Macro Look-Up Table
+## Electrical Circuit Schematic Diagram
+![Schematic Diagram](https://raw.githubusercontent.com/sammdu/SwimMeet_Commander/master/Pictures/schematic.png)
+
+## Printed Circuit Board Layout
+The PCB has 2 copper layers.
+
+#### Front/Top:
+![PCB Front](https://raw.githubusercontent.com/sammdu/SwimMeet_Commander/master/Pictures/pcb3d_f.png)
+#### Back/Bottom:
+![PCB Back](https://raw.githubusercontent.com/sammdu/SwimMeet_Commander/master/Pictures/pcb3d_b.png)
+
+## Macro Look-Up Table
 *Note: For the MCP23017 IO expander, the GPIO-A memory pointer is `0x12`, GPIO-B memory pointer is `0x13`.*   
 *Every input pin of the MCP23017 is pulled down to GND by a 10kOhm resistor, making them active-high.*   
 
