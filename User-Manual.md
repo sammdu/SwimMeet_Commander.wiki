@@ -11,7 +11,7 @@ The PCB has 2 copper layers.
 
 ## Macro Look-Up Table
 *Note: For the MCP23017 IO expander, the GPIO-A memory pointer is `0x12`, GPIO-B memory pointer is `0x13`.*   
-*Every input pin of the MCP23017 is pulled down to GND by a 10kOhm resistor, making them active-high.*   
+*Every input pin of the MCP23017 is pulled up to 5V by a 10kOhm resistor, making them active-low.*   
 
 | Functionality | Keyboard Shortcut | Physical Key | IC Pin | GPIO Group | I2C Reading |
 | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -28,3 +28,13 @@ The PCB has 2 copper layers.
 | Accept Discrepancy | `←`, pause, `Enter` | `SW13` | 28 | A | `0b01111111` |
 | Enter | `Enter` | `SW9` | 24 | A | `0b11110111` |
 | Close Window | `Alt`+`F4` | `SW8` | 23 | A | `0b11111011` |
+
+## Debugging
+There is a debug switch built-in to the device located at the bottom-left side of the device, schematically notated as `S2`, shown below by the green box.
+
+<img height="300px" src="https://raw.githubusercontent.com/sammdu/SwimMeet_Commander/master/Pictures/debug_switch_location.png" alt="Debug Switch Location">
+
+When in `NORMAL_OPS` (top) position, the device functions normally, sending intended keyboard shortcuts.   
+When in `DEBUG` (bottom) position, the device goes into debug mode. When a key is pressed, it will type out the intended functionality and keyboard shortcut into any text box, as shown below.
+
+<img height="300px" src="https://raw.githubusercontent.com/sammdu/SwimMeet_Commander/master/Pictures/temp.png" alt="Debug Info Screenshot">
