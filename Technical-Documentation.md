@@ -1,6 +1,6 @@
 ## Electrical Circuit Schematic Diagram
 
-> [See Schematic as a PDF File](https://github.com/sammdu/SwimMeet_Commander/blob/master/PDFs/schematic.pdf)   
+> 🔗 [See Schematic as a PDF File](https://github.com/sammdu/SwimMeet_Commander/blob/master/PDFs/schematic.pdf)   
 
 ![Schematic Diagram](https://raw.githubusercontent.com/sammdu/SwimMeet_Commander/master/Pictures/schematic.png)
 
@@ -8,9 +8,9 @@
 
 The PCB has 2 copper layers.   
 
-> [See PCB as a PDF File in Real Size](https://github.com/sammdu/SwimMeet_Commander/blob/master/PDFs/schematic.pdf)   
+> 🔗 [See PCB as a PDF File in Real Size](https://github.com/sammdu/SwimMeet_Commander/blob/master/PDFs/schematic.pdf)   
 
-> [See Gerber Production Files](https://github.com/sammdu/SwimMeet_Commander/blob/master/KiCad/Gerbers/SwimMeet_Commander_KiCAD-Gerbers_20200112.zip) (Revision: 2020-01-12)   
+> 🔗 [See Gerber Production Files](https://github.com/sammdu/SwimMeet_Commander/blob/master/KiCad/Gerbers/SwimMeet_Commander_KiCAD-Gerbers_20200112.zip) (Revision: 2020-01-12)   
 
 #### Front/Top:
 ![PCB Front](https://raw.githubusercontent.com/sammdu/SwimMeet_Commander/master/Pictures/pcb3d_f.png)   
@@ -23,9 +23,9 @@ The PCB has 2 copper layers.
 *Note: For the MCP23017 IO expander, the GPIO-A memory pointer is `0x12`, GPIO-B memory pointer is `0x13`.*   
 *Every input pin of the MCP23017 is pulled up to 5V by a 10kOhm resistor, making them active-low.*   
 
-> [See Official Datasheet for MCP23017 from Microchip](http://ww1.microchip.com/downloads/en/DeviceDoc/20001952C.pdf)   
+> 🔗 [See Official Datasheet for MCP23017 from Microchip](http://ww1.microchip.com/downloads/en/DeviceDoc/20001952C.pdf)   
 
-> [See Official HID Specifications by the USB Forum](https://www.usb.org/sites/default/files/documents/hut1_12v2.pdf)   
+> 🔗 [See Official HID Specifications by the USB Forum](https://www.usb.org/sites/default/files/documents/hut1_12v2.pdf)   
 
 | Functionality | Keyboard Shortcut | Physical Key | IC Pin | GPIO Group | I2C Reading |
 | :---: | :---: | :---: | :---: | :---: | :---: |
